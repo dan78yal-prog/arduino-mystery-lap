@@ -1,0 +1,6 @@
+{
+  "name": "مختبر أردوينو الغامض – اكتشف، وصّل، وشغّل!",
+  "description": "تطبيق تعليمي تفاعلي لتحديات الأردوينو المخفية مع محاكاة الدوائر الإلكترونية ومرشد صوتي عربي ذكي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
